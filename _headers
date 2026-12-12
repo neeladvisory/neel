@@ -15,5 +15,11 @@
 /hakim
   X-Robots-Tag: noindex
 
+/wai
+  X-Robots-Tag: noindex
+
+/faiq
+  X-Robots-Tag: noindex
+
 /assets/ecard/*.vcf
   Content-Type: text/vcard; charset=utf-8
