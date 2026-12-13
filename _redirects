@@ -21,3 +21,4 @@
 /ms/privasi /privacy 302
 /ms/* / 302
 /services/ai-automations/operation-automation /services/ai-automations/agentic-automation 301
+/login https://app.neeladvisory.my/login 302
