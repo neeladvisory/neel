@@ -9,7 +9,7 @@
 /services/ai-automations/never-miss-a-customer /services/ai-automations/ai-voice-receptionist 301
 /services/ai-automations/keep-them-coming-back /services/ai-automations 301
 /services/ai-automations/run-the-back-office /services/ai-automations/agentic-automation 301
-/ms / 302
+/ms /bm 302
 /ms/perkhidmatan /services/strategy-advisory 302
 /ms/perkhidmatan/strategi-nasihat /services/strategy-advisory 302
 /ms/perkhidmatan/ai-automasi /services/ai-automations 302
@@ -19,6 +19,6 @@
 /ms/cara-kami-bekerja /how-we-work 302
 /ms/tentang /about 302
 /ms/privasi /privacy 302
-/ms/* / 302
+/ms/* /bm 302
 /services/ai-automations/operation-automation /services/ai-automations/agentic-automation 301
 /login https://app.neeladvisory.my/login 302
