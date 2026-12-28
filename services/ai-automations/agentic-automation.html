@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="/favicon.png">
 <link rel="preload" href="/assets/fonts/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/neel.css?v=2">
+<link rel="stylesheet" href="/assets/neel.css?v=3">
 <style>
 body{margin:0;background:#3A261A}
 .flowline{stroke-dasharray:6 7;animation:dash 1.6s linear infinite}
@@ -24,7 +24,7 @@ body{margin:0;background:#3A261A}
 .ph-hero{position:relative;isolation:isolate}
 .ph-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(180deg,rgb(58 38 26 / 0.74) 0%,rgb(58 38 26 / 0.84) 55%,#3A261A 100%),url(/assets/photos/library-agentic.jpg);background-size:cover;background-position:center}
 </style>
-<script src="/assets/neel-reveal.js" defer></script>
+<script src="/assets/neel-reveal.js?v=3" defer></script>
 </head>
 <body>
 <a href="#main" class="skip" style="position: absolute; left: -9999px">Skip to content</a>
@@ -80,7 +80,7 @@ body{margin:0;background:#3A261A}
 <h1 class="h1 words" style="font-size: clamp(40px, 5.2vw, 74px)"><span style="--w:0">AI</span> <span style="--w:1">agents</span> <span style="--w:2">for</span> <span style="--w:3">the</span> <span style="--w:4">busywork.</span> <span style="--w:5">You</span> <span style="--w:6" class="ul">approve.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 15 C 70 7, 140 19, 200 11 S 275 9, 296 14"/></svg></span></h1>
 <p class="lead" data-r style="--d:500ms">We design, build and run AI agents that take routine work off your team, across marketing, sales, operations, finance and support. They work from your CRM, follow your rules, and wait for your yes before anything leaves the business.</p>
 <div class="row" data-r style="--d:650ms">
-<a class="btn btn-navy" href="/diagnostic">Book a free 30-min diagnostic <span class="arr">→</span></a>
+<a class="btn btn-navy" href="/diagnostic">Request a free 30-min diagnostic <span class="arr">→</span></a>
 <a class="btn btn-ghost" href="#team" style="background: #FFFDF8">See what agents can do</a>
 </div>
 </div>
@@ -144,7 +144,7 @@ body{margin:0;background:#3A261A}
 <h2 class="h2">Hand the busywork <span class="hl">to AI agents.</span></h2>
 <p class="lead" style="font-size: 17px">Tell us where work piles up today and which systems you use.</p>
 </div>
-<a class="btn btn-navy" href="/diagnostic">Book my free diagnostic <span class="arr">→</span></a>
+<a class="btn btn-navy" href="/diagnostic">Request my free diagnostic <span class="arr">→</span></a>
 </div>
 <div class="row" style="gap: 24px; margin-top: 28px"><a class="link" href="/services/ai-automations/ai-voice-receptionist">AI Voice Receptionist <span class="arr">→</span></a><a class="link" href="/services/ai-automations/ai-workforce">AI Workforce <span class="arr">→</span></a></div>
 </div>
@@ -158,7 +158,7 @@ body{margin:0;background:#3A261A}
 <div style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 14px">
 <span style="display: flex; align-items: center; gap: 10px"><img src="/assets/neel-cube-light.svg" alt="" width="36" height="36" style="display: block"><span style="font-family: Manrope, system-ui, sans-serif; font-weight: 800; font-size: 21px; color: #F4EFE4">NEEL <span style="font-weight: 600; color: #E8D3A2">Advisory</span></span></span>
 <span style="font-size: 15px; line-height: 1.6; max-width: 34ch; color: #E0D5BF">Business consultancy and AI automation, built and run for your business.</span>
-<span style="font-size: 15px; color: #E0D5BF; display: flex; flex-wrap: wrap; align-items: center; gap: 0 7px"><a href="tel:+60360432474" style="color: #E8D3A2; font-weight: 600; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px"><span class="dot"></span>Call AIRA, 24/7</a><span>or</span><a href="https://wa.me/601123412432" target="_blank" rel="noopener" style="color: #E8D3A2; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; display: inline-flex; align-items: center">WhatsApp us</a></span>
+<span style="font-size: 15px; color: #E0D5BF; display: flex; flex-wrap: wrap; align-items: center; gap: 0 7px"><a href="tel:+60360432474" style="color: #E8D3A2; font-weight: 600; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; gap: 8px"><span class="dot"></span>Call AIRA, 24/7: +60 3-6043 2474</a><span>or</span><a href="https://wa.me/601123412432" target="_blank" rel="noopener" style="color: #E8D3A2; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; display: inline-flex; align-items: center">WhatsApp us</a></span>
 <span style="font-size: 15px; line-height: 1.6; color: #E0D5BF">For further enquiries, please email <a href="mailto:support@neeladvisory.my" style="color: #E8D3A2; font-weight: 600; text-decoration: none">support@neeladvisory.my</a></span>
 </div>
 <nav aria-label="Footer" style="flex: 2 1 520px; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px">
@@ -174,12 +174,14 @@ body{margin:0;background:#3A261A}
 <a href="/services/ai-automations/ai-workforce" style="color: #E6EBE8; text-decoration: none; font-size: 15px">AI Workforce</a>
 <a href="/services/ai-automations/website-development" style="color: #E6EBE8; text-decoration: none; font-size: 15px">Website Development</a>
 <a href="/services/ai-automations/personal" style="color: #E6EBE8; text-decoration: none; font-size: 15px">Personal receptionist</a>
+<a href="/training-providers" style="color: #E6EBE8; text-decoration: none; font-size: 15px">For training providers</a>
 </div>
 <div style="display: flex; flex-direction: column; gap: 10px">
 <span style="font-size: 12.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #B8944F">Company</span>
 <a href="/how-we-work" style="color: #E6EBE8; text-decoration: none; font-size: 15px">How we work</a>
 <a href="/about" style="color: #E6EBE8; text-decoration: none; font-size: 15px">About</a>
 <a href="/privacy" style="color: #E6EBE8; text-decoration: none; font-size: 15px">Privacy notice</a>
+<a href="/bm" hreflang="ms" lang="ms" style="color: #E6EBE8; text-decoration: none; font-size: 15px">Bahasa Malaysia</a>
 </div>
 </nav>
 </div>

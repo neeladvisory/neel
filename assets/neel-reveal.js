@@ -120,3 +120,11 @@
   function scan(){document.querySelectorAll(sel).forEach(function(n){if(!seen.has(n)){seen.add(n);io.observe(n);}});}
   scan(); setTimeout(scan,800); setTimeout(scan,2500);
 })();
+
+/* phones: show the call and WhatsApp buttons once the opening screen is behind you */
+(function(){
+  var root=document.documentElement;
+  root.classList.add('js-f');
+  function f(){root.classList.toggle('past-hero',(window.scrollY||0)>(window.innerHeight||800)*0.9);}
+  window.addEventListener('scroll',f,{passive:true}); f();
+})();
